@@ -10,7 +10,8 @@ const FIREBASE_CONFIG = {
 };
 
 // Change this PIN — everyone in your family uses this to open the app
-const FAMILY_PIN = "1234";
+const FAMILY_PIN = "1352";
 
 // Your private family database path — keep this secret
 const FAMILY_ID = "gobi-family-2024";
+
